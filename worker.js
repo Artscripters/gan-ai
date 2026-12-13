@@ -28,7 +28,7 @@ b{font-size:15px}small{display:block;color:#8a93a8;font-size:11px}
 #pass{margin:8px 10px 0;padding:8px;border-radius:8px;border:1px solid #ffd500;background:#141a29;color:#fff;font-size:16px}
 form{display:flex;gap:6px;padding:8px 10px}
 #input{flex:1;min-width:0;border-radius:18px;border:1px solid #2a3350;background:#141a29;color:#fff;padding:8px 12px;font-size:16px}
-button{border:0;border-radius:16px;padding:6px 12px;background:#009e60;color:#fff}
+button{border:0;border-radius:16px;padding:6px 12px;background:#009e60;color:#fff}body{background:radial-gradient(circle at 0 20%,#0051ba55,transparent 45%),radial-gradient(circle at 100% 50%,#ff590040,transparent 45%),radial-gradient(circle at 20% 90%,#009e6045,transparent 45%),linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) 0 0/28px 28px,#07090f}
 </style></head><body>
 <header><div class="cube" id="cube"></div><div><b>Gan AI</b><small>cube talk + script helper</small></div></header>
 <div class="stripe"></div>
