@@ -1,0 +1,3 @@
+body::before{content:"";position:fixed;inset:0;
+background:url("https://raw.githubusercontent.com/Artscripters/gan-ai/main/gan-logo.png") center/60% no-repeat;
+opacity:.12;pointer-events:none;z-index:9999}
