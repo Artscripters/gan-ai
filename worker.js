@@ -29,6 +29,15 @@ b{font-size:15px}small{display:block;color:#8a93a8;font-size:11px}
 form{display:flex;gap:6px;padding:8px 10px}
 #input{flex:1;min-width:0;border-radius:18px;border:1px solid #2a3350;background:#141a29;color:#fff;padding:8px 12px;font-size:16px}
 button{border:0;border-radius:16px;padding:6px 12px;background:#009e60;color:#fff}body{background:radial-gradient(circle at 0 20%,#0051ba55,transparent 45%),radial-gradient(circle at 100% 50%,#ff590040,transparent 45%),radial-gradient(circle at 20% 90%,#009e6045,transparent 45%),linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) 0 0/28px 28px,#07090f}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:.12;background:url("https://raw.githubusercontent.com/Artscripters/gan-ai/main/gan-logo.png") center/65% no-repeat}
+header{padding:12px;box-shadow:0 4px 20px #0008}
+header b{font-size:19px;letter-spacing:1px}
+.msg{border-radius:16px;font-size:15px;box-shadow:0 3px 10px #0006}
+.user{background:linear-gradient(135deg,#0051ba,#2b7bff)}
+.assistant{background:#141a29e6}
+#chips button{background:#141a29;border:1px solid #ffd50088;padding:8px 14px}
+#input{padding:12px 16px;border:1px solid #2b7bff;box-shadow:0 0 10px #0051ba66}
+#send{background:linear-gradient(135deg,#ff5900,#c41e3a);font-weight:bold;padding:0 20px;border-radius:20px}
 </style></head><body>
 <header><div class="cube" id="cube"></div><div><b>Gan AI</b><small>cube talk + script helper</small></div></header>
 <div class="stripe"></div>
